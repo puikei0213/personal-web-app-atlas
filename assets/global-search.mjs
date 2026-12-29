@@ -1,5 +1,5 @@
 /**
- * 配合己用工具包 · Raycast 級全域快捷搜尋 (Omnibox)
+ * 美綜工具包 · Raycast 級全域快捷搜尋 (Omnibox)
  * 支援「/」與「Cmd/Ctrl + K」聚焦、中文/英文/網域/標籤/別名即時過濾、
  * ↑/↓ 選取、Enter 直接新分頁開啟、Shift+Enter 開啟詳情頁、Esc 關閉。
  */

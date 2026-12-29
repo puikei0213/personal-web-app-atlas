@@ -1,5 +1,5 @@
 /**
- * 配合己用工具包 · O(1) 雙向反向索引與關聯視圖模組 (Relation View)
+ * 美綜工具包 · O(1) 雙向反向索引與關聯視圖模組 (Relation View)
  * 在瀏覽器端將精簡的 atlas.json 即時編譯為 Map 雙向索引：
  * 分類 ⇄ App、技術棧 ⇄ App、標籤 ⇄ App、同系列合集 ⇄ App、對稱 relatedIds 圖。
  */

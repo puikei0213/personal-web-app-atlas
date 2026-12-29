@@ -1,5 +1,5 @@
 /**
- * 配合己用工具包 · 入庫管理、三層混合縮圖解析、備份匯出與 GitHub REST API 直寫模組
+ * 美綜工具包 · 入庫管理、三層混合縮圖解析、備份匯出與 GitHub REST API 直寫模組
  * 嚴格遵守安全規範：GitHub Fine-grained PAT 僅儲存於使用者瀏覽器本地 localStorage，絕不寫入程式碼或 repo。
  */
 
@@ -123,7 +123,7 @@ export function createSvgCoverDataUri(app, categoryName = '') {
   <text x="74" y="388" fill="#fffaf0" font-family="Noto Sans TC,PingFang TC,sans-serif" font-size="48" font-weight="800">${escapeXml(shortName)}</text>
   <text x="74" y="440" fill="#cbe0d7" fill-opacity="0.9" font-family="ui-monospace,Menlo,monospace" font-size="24">${escapeXml(domain)}</text>
   <line x1="74" y1="488" x2="886" y2="488" stroke="#e2bd78" stroke-opacity="0.22" stroke-width="1"/>
-  <text x="74" y="528" fill="#e2bd78" fill-opacity="0.8" font-family="Noto Sans TC,PingFang TC,sans-serif" font-size="18" letter-spacing="2">配合己用工具包 · COLLECTOR COVER</text>
+  <text x="74" y="528" fill="#e2bd78" fill-opacity="0.8" font-family="Noto Sans TC,PingFang TC,sans-serif" font-size="18" letter-spacing="2">美綜工具包 · COLLECTOR COVER</text>
 </svg>`;
 
   return `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;

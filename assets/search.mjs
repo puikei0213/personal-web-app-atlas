@@ -1,5 +1,5 @@
 /**
- * 配合己用工具包 · 核心搜尋引擎 (Pure Functional Search & Filter Engine)
+ * 美綜工具包 · 核心搜尋引擎 (Pure Functional Search & Filter Engine)
  * 支援大小寫 / 全半形正規化、多詞 AND 比對、別名/標籤/技術棧/網域權重評分與多維度排序。
  */
 

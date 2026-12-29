@@ -1,5 +1,5 @@
 /**
- * 配合己用工具包 · 核心應用引擎 (Core App Coordinator)
+ * 美綜工具包 · 核心應用引擎 (Core App Coordinator)
  * 負責：雙 JSON 並行快取載入、XSS escape()、按需激活 (Page-Scoped Hydration)、
  * localStorage 個人狀態、URLSearchParams 雙向同步、Quick Preview iframe 彈窗與側邊欄渲染。
  */
@@ -885,7 +885,7 @@ async function bootstrap() {
     const app = state.index.appById.get(id);
 
     if (!app) {
-      document.title = '找不到工具 · 配合己用工具包';
+      document.title = '找不到工具 · 美綜工具包';
       detailRoot.innerHTML = `
         <div class="empty-state">
           <h1>找不到這個工具</h1>
@@ -896,7 +896,7 @@ async function bootstrap() {
       return;
     }
 
-    document.title = `${app.name} · 配合己用工具包`;
+    document.title = `${app.name} · 美綜工具包`;
 
     const favSet = getFavoriteSet();
     const isFav = favSet.has(app.id);

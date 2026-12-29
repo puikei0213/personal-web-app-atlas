@@ -1,9 +1,9 @@
 {
   "site": {
-    "name": "配合己用工具包",
+    "name": "美綜工具包",
     "subtitle": "免安裝小工具收納站",
     "tagline": "收藏順手的網頁小工具，點一下就能馬上開啟使用。",
-    "footerNote": "配合己用工具包 · 免安裝小工具收納站"
+    "footerNote": "免安裝小工具收納站"
   },
   "nav": {
     "home": "首頁總覽",
@@ -23,7 +23,7 @@
   },
   "hero": {
     "eyebrow": "PERSONAL WEB APP ATLAS",
-    "title": "配合己用工具包",
+    "title": "美綜工具包",
     "subtitle": "為自己量身打造的免安裝小工具收納站，把散落在書籤列的順手網頁工具統一整理、分類收藏，點一下就能馬上開啟。",
     "ctaAdd": "+ 新增工具",
     "ctaCatalog": "瀏覽全部工具",
